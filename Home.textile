@@ -10,4 +10,4 @@ Features
 
 Visit our forum at <a href="http://qwench.net">www.qwench.net</a>
 
-To see a live active demo of this software visit <a href="http://askagamer.net/" title="AskaGamer">www.askagamer.net</a>
+Go to the following link to see an live active website utilizing the qwench software - <a href="http://askagamer.net/" title="AskaGamer">www.askagamer.net</a>
