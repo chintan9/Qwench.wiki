@@ -7,3 +7,5 @@ Features
 4. Ability to lock site to registered users only
 5. Clean CSS layout
 6. Works in all major browsers
+
+Visit our forum at <a href="http://qwench.net">www.qwench.net</a>
