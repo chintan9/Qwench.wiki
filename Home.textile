@@ -9,3 +9,5 @@ Features
 6. Works in all major browsers
 
 Visit our forum at <a href="http://qwench.net">www.qwench.net</a>
+
+To see a live active demo of this software visit <a href="http://askagamer.net/" title="AskaGamer">www.askagamer.net</a>
